@@ -1,0 +1,7 @@
+README.md
+setup.py
+fairscan.egg-info/PKG-INFO
+fairscan.egg-info/SOURCES.txt
+fairscan.egg-info/dependency_links.txt
+fairscan.egg-info/requires.txt
+fairscan.egg-info/top_level.txt
